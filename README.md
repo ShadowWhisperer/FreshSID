@@ -1,4 +1,5 @@
-Only works on **Windows 11**  
+Only works on **Windows 11**.  
+Will not work if machine needs to restart for updates.  
 <br/>  
 
 Having 2+ cloned machines on the same network breaks Windows file sharing.  
