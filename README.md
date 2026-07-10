@@ -1,6 +1,6 @@
 > [!CAUTION]
 > This has been tested on over 40 systems. 2 of them would not boot after running this (BSOD).
-> I reccomend running this, before adding / deleting files from the newly cloned system.
+> I recommend running this, before adding / deleting files from the newly cloned system.
 > System restore does not fix this. You will need to re-do the imaging process.
 > 
 > - Only works on **Windows 11**.  
